@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Software · Statistical Algorithms for Neural Dynamics Lab</title>
+<meta name="description" content="glhmm and genephys: open-source Python toolboxes from the Statistical Algorithms for Neural Dynamics Lab for modelling brain dynamics.">
+<link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/stix-two-text-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=18">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head"><div class="wrap head-inner">
+  <a class="brand" href="index.html">
+    <span class="brand-name">Statistical Algorithms for Neural Dynamics Lab</span>
+    <span class="brand-sub">CRM Barcelona / CFIN Aarhus</span>
+  </a>
+  <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="research.html">Research</a>
+    <a href="people.html">People</a>
+    <a href="publications.html">Publications</a>
+    <a href="software.html">Software</a>
+    <a href="join_us.html">Join Us</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</div></header>
+
+<main id="main">
+<section class="page-head"><div class="wrap grid">
+  <div class="col-head">
+    <h1>Software</h1>
+  </div>
+  <p class="lede col-offset">Our methods are released as installable Python packages with documentation,
+  tutorials and examples, so that other groups can use and check them.</p>
+</div></section>
+
+<section class="section" id="glhmm"><div class="wrap grid">
+  <div class="col-left"><h2 class="sub">glhmm</h2></div>
+  <div class="col-main">
+    <p>A Python package for the <strong>Gaussian-linear hidden Markov model</strong>.
+    It describes time-varying activity, spectral content and connectivity, and relates them to non-brain
+    variables such as behavioural or physiological measurements. It works with fMRI, MEG, EEG and ECoG data.</p>
+    <ul class="steps">
+      <li>Gaussian and Gaussian-linear HMM variants, with decoding and inference</li>
+      <li>Statistical testing of state dynamics against behavioural and physiological variables</li>
+      <li>GPU acceleration through CuPy for large datasets</li>
+      <li>A graphical interface for training and inspecting models without writing code</li>
+      <li>Jupyter notebook tutorials that go through a full analysis</li>
+    </ul>
+    <div class="code"><span class="c"># stable release</span>
+pip install glhmm
+
+<span class="c"># development version</span>
+pip install git+https://github.com/vidaurre/glhmm</div>
+    <p class="links"><a class="more" href="https://github.com/vidaurre/glhmm">Repository</a>
+    <a class="more" href="https://glhmm.readthedocs.io/en/latest/index.html">Documentation</a></p>
+  </div>
+
+  <div class="col-side">
+    <div class="side">
+      <h3>Summary</h3>
+      <dl class="kv">
+        <div><dt>Language</dt><dd>Python 3.10+</dd></div>
+        <div><dt>Install</dt><dd><code>pip install glhmm</code></dd></div>
+        <div><dt>Licence</dt><dd>GPL-3.0</dd></div>
+        <div><dt>Depends on</dt><dd>NumPy, SciPy, scikit-learn</dd></div>
+        <div><dt>Data</dt><dd>fMRI, MEG, EEG, ECoG</dd></div>
+        <div><dt>Cite</dt><dd><a href="https://doi.org/10.1162/imag_a_00460">Vidaurre et al., <i>Imaging Neuroscience</i></a></dd></div>
+      </dl>
+    </div>
+    <div class="side">
+      <h3>Tutorials and protocols</h3>
+      <ul class="plain">
+        <li><a href="https://github.com/vidaurre/glhmm/tree/main/docs/notebooks">Example notebooks</a></li>
+        <li><a href="https://github.com/Nick7900/glhmm_protocols">glhmm protocols and GUI</a></li>
+        <li><a href="https://www.nature.com/articles/s41596-025-01300-2">Statistical testing protocol, Nature Protocols</a></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section class="section" id="genephys"><div class="wrap grid">
+  <div class="col-left"><h2 class="sub">genephys</h2></div>
+  <div class="col-main">
+    <p>A generative model of <strong>electrophysiological responses to
+    stimulation</strong>. genephys simulates EEG or MEG data from a psychometric experiment, baseline and
+    post-stimulus, continuous or trial-based, with spontaneously time-varying amplitude and frequency,
+    and with several kinds of stimulus-driven effect that can be switched on and off.</p>
+    <p>The purpose is to have ground truth. A pattern of decoding accuracy that seems to support one
+    mechanism can often be produced by another. Simulating data under a known model and running the same
+    analysis on it shows which interpretations a result supports.</p>
+    <ul class="steps">
+      <li>Phase-resetting and additive oscillatory responses, and mixtures of the two</li>
+      <li>Non-oscillatory, evoked-potential responses with configurable delays and jitter</li>
+      <li>Built-in decoding analysis and plotting, to compare simulations with real recordings</li>
+      <li>Notebooks that reproduce the figures in the accompanying paper</li>
+    </ul>
+    <div class="code">pip install git+https://github.com/vidaurre/genephys</div>
+    <p class="links"><a class="more" href="https://github.com/vidaurre/genephys">Repository</a>
+    <a class="more" href="https://genephys-doc.readthedocs.io/en/latest/index.html">Documentation</a></p>
+  </div>
+  <div class="col-side">
+    <div class="side">
+      <h3>Summary</h3>
+      <dl class="kv">
+        <div><dt>Language</dt><dd>Python</dd></div>
+        <div><dt>Licence</dt><dd>GPL-3.0</dd></div>
+        <div><dt>Simulates</dt><dd>EEG and MEG, task and resting state</dd></div>
+        <div><dt>Status</dt><dd>Under development</dd></div>
+        <div><dt>Cite</dt><dd><a href="https://doi.org/10.7554/eLife.87729.3">Vidaurre, <i>eLife</i> 12:RP87729 (2024)</a></dd></div>
+      </dl>
+    </div>
+    <div class="side">
+      <h3>Typical uses</h3>
+      <p>Checking a decoding pipeline, estimating how much data a
+      planned analysis needs, and testing whether a proposed mechanism could produce an observed pattern.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap grid">
+  <div class="col-left"><h2>Other code</h2></div>
+  <ol class="entries col-wide">
+    <li><div class="head"><h3>HMM-MAR</h3><span class="note">MATLAB · Superseded by glhmm</span></div>
+      <p>The original toolbox for finding and describing transient connectivity, including the time-delay
+      embedded and multivariate autoregressive observation models used in much of the earlier MEG and fMRI
+      work. Maintained with the OHBA analysis group in Oxford.
+      <a href="https://github.com/OHBA-analysis/HMM-MAR">github.com/OHBA-analysis/HMM-MAR</a></p></li>
+    <li><div class="head"><h3>Fisher kernel</h3><span class="note">MATLAB · Prediction from HMMs</span></div>
+      <p>Code for building Fisher kernels from fitted HMMs, so that whole generative models, rather than
+      summary statistics, can be used to predict individual traits.
+      <a href="https://github.com/ahrends/FisherKernel">github.com/ahrends/FisherKernel</a></p></li>
+  </ol>
+</div></section>
+
+<section class="section tight"><div class="wrap grid">
+  <div class="col-left"><h2>Questions and bugs</h2></div>
+  <div class="col-right">
+    <p>For bugs and usage questions, open an issue on the GitHub repository of the toolbox, so that other
+    users can see the answer. For questions about applying these methods to a particular dataset or about
+    a collaboration, <a href="contact.html">write to us</a>.</p>
+  </div>
+</div></section>
+</main>
+
+<footer class="site-foot"><div class="wrap grid">
+  <div class="col-left">
+    <strong>Statistical Algorithms for Neural Dynamics Lab</strong>
+    Computational and Mathematical Neuroscience
+    <div class="houses">
+      <img src="logos/crm.png" alt="Centre de Recerca Matemàtica" width="104" height="34">
+      <img class="seal" src="logos/au-seal.svg" alt="Aarhus University" width="38" height="38">
+    </div>
+  </div>
+  <div class="col-mid">
+    Centre de Recerca Matemàtica<br>
+    Campus de Bellaterra, Edifici C<br>
+    08193 Bellaterra (Barcelona), Spain
+  </div>
+  <div class="col-mid2">
+    CFIN, Center of Functionally Integrative Neuroscience<br>
+    Aarhus University<br>
+    Universitetsbyen 3, Building 1710<br>
+    8000 Aarhus C, Denmark
+  </div>
+  <nav class="foot-links col-end" aria-label="Footer">
+    <a href="index.html">Home</a>
+    <a href="research.html">Research</a>
+    <a href="people.html">People</a>
+    <a href="publications.html">Publications</a>
+    <a href="software.html">Software</a>
+    <a href="join_us.html">Join Us</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</div></footer>
+
+<script src="script.js?v=5"></script>
+</body>
+</html>

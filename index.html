@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Statistical Algorithms for Neural Dynamics Lab: computational modelling of brain dynamics</title>
+<meta name="description" content="The Statistical Algorithms for Neural Dynamics Lab at the Centre de Recerca Matemàtica (Barcelona) and CFIN (Aarhus) builds statistical models of brain dynamics from MEG, EEG, fMRI and intracranial data.">
+<link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/stix-two-text-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=18">
+</head>
+<body class="home">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head"><div class="wrap head-inner">
+  <a class="brand" href="index.html">
+    <span class="brand-name">Statistical Algorithms for Neural Dynamics Lab</span>
+    <span class="brand-sub">CRM Barcelona / CFIN Aarhus</span>
+  </a>
+  <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="research.html">Research</a>
+    <a href="people.html">People</a>
+    <a href="publications.html">Publications</a>
+    <a href="software.html">Software</a>
+    <a href="join_us.html">Join Us</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</div></header>
+
+<main id="main">
+<section class="cover"><div class="wrap grid cover-body">
+  <div class="cover-title">
+    <h1><span>Time-resolved</span> <span>brain dynamics</span></h1>
+    <p class="lede">We use modelling and machine learning techniques to characterise self-generated activity in the brain, how this activity shapes perception, how this interplay varies across people, and how it covaries with clinical and non-clinical traits.</p>
+  </div>
+
+  <!-- data-hero-anim: script.js replaces the SVG with an animated canvas (see README). -->
+  <div class="cover-figure">
+    <figure class="sequence" data-hero-anim>
+    <svg viewBox="0 0 600 392" role="img" aria-label="An inferred hidden state sequence: five recurring brain states, visited one at a time, over time.">
+      <g font-family="Archivo, Helvetica Neue, Arial, sans-serif" font-size="12" fill="currentColor" fill-opacity=".85">
+        <text x="0" y="31">State 1</text>
+        <text x="0" y="101">State 2</text>
+        <text x="0" y="172">State 3</text>
+        <text x="0" y="242">State 4</text>
+        <text x="0" y="313">State 5</text>
+        <text x="594" y="374" text-anchor="end">state sequence · time</text>
+      </g>
+      <g stroke="currentColor" stroke-opacity=".55"><line x1="66" y1="350" x2="594" y2="350"/><line x1="66" y1="350" x2="66" y2="355"/><line x1="154" y1="350" x2="154" y2="355"/><line x1="242" y1="350" x2="242" y2="355"/><line x1="330" y1="350" x2="330" y2="355"/><line x1="418" y1="350" x2="418" y2="355"/><line x1="506" y1="350" x2="506" y2="355"/><line x1="594" y1="350" x2="594" y2="355"/></g>
+      <g class="seq-states">
+        <rect x="66" y="149" width="14" height="38" fill="currentColor" fill-opacity="0.88"/>
+        <rect x="80" y="290" width="38" height="38" fill="currentColor" fill-opacity="0.64"/>
+        <rect x="118" y="8" width="10" height="38" fill="currentColor" fill-opacity="1"/>
+        <rect x="128" y="78" width="18" height="38" fill="currentColor" fill-opacity="0.8"/>
+        <rect x="146" y="8" width="30" height="38" fill="currentColor" fill-opacity="1"/>
+        <rect x="176" y="149" width="10" height="38" fill="currentColor" fill-opacity="0.88"/>
+        <rect x="186" y="8" width="24" height="38" fill="currentColor" fill-opacity="1"/>
+        <rect x="210" y="290" width="10" height="38" fill="currentColor" fill-opacity="0.64"/>
+        <rect x="220" y="78" width="10" height="38" fill="currentColor" fill-opacity="0.8"/>
+        <rect x="230" y="290" width="10" height="38" fill="currentColor" fill-opacity="0.64"/>
+        <rect x="240" y="8" width="14" height="38" fill="currentColor" fill-opacity="1"/>
+        <rect x="254" y="78" width="30" height="38" fill="currentColor" fill-opacity="0.8"/>
+        <rect x="284" y="290" width="10" height="38" fill="currentColor" fill-opacity="0.64"/>
+        <rect x="294" y="78" width="10" height="38" fill="currentColor" fill-opacity="0.8"/>
+        <rect x="304" y="149" width="18" height="38" fill="currentColor" fill-opacity="0.88"/>
+        <rect x="322" y="290" width="14" height="38" fill="currentColor" fill-opacity="0.64"/>
+        <rect x="336" y="8" width="30" height="38" fill="currentColor" fill-opacity="1"/>
+        <rect x="366" y="219" width="30" height="38" fill="currentColor" fill-opacity="0.72"/>
+        <rect x="396" y="78" width="10" height="38" fill="currentColor" fill-opacity="0.8"/>
+        <rect x="406" y="149" width="18" height="38" fill="currentColor" fill-opacity="0.88"/>
+        <rect x="424" y="8" width="30" height="38" fill="currentColor" fill-opacity="1"/>
+        <rect x="454" y="78" width="30" height="38" fill="currentColor" fill-opacity="0.8"/>
+        <rect x="484" y="8" width="30" height="38" fill="currentColor" fill-opacity="1"/>
+        <rect x="514" y="149" width="24" height="38" fill="currentColor" fill-opacity="0.88"/>
+        <rect x="538" y="290" width="48" height="38" fill="currentColor" fill-opacity="0.64"/>
+        <rect x="586" y="149" width="8" height="38" fill="currentColor" fill-opacity="0.88"/>
+      </g>
+      <line class="seq-cursor" style="--seq-w:528px" x1="66" y1="0" x2="66" y2="350" stroke="currentColor" stroke-width="2"/>
+    </svg>
+    <figcaption><b>Fig. 1</b><div><p>Simulated recordings divided into five recurring states, then grouped by
+    state over time, as our models do with real MEG, EEG or fMRI data. Each state has its own pattern of
+    amplitude, spectral content and connectivity, and the sequence is inferred from the data.</p>
+    <button class="anim-control" type="button" hidden>Pause</button></div></figcaption>
+    </figure>
+  </div>
+
+  <div class="imprint">
+    <div class="house"><b>Based at</b><span><a href="https://www.crm.cat/_neuroscience/">Centre de Recerca Matemàtica</a>, Barcelona<br><a href="https://cfin.au.dk/">CFIN</a>, Aarhus University</span></div>
+    <dl>
+      <div><dt>Group leader</dt><dd><a href="people.html">Diego Vidaurre</a></dd></div>
+      <div><dt>Software</dt><dd><a href="software.html#glhmm">glhmm</a> and <a href="software.html#genephys">genephys</a>, both in Python</dd></div>
+      <div><dt>Data</dt><dd>MEG, EEG, fMRI, ECoG and other intracranial recordings</dd></div>
+      <div><dt>Joining</dt><dd><a href="join_us.html">How to join</a></dd></div>
+    </dl>
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap grid">
+  <div class="col-left"><h2>Joining the group</h2></div>
+  <div class="col-right">
+    <p>We take PhD students, postdocs and visiting researchers with backgrounds in statistics, machine
+    learning, physics, engineering or neuroscience. Open positions and funding routes are on the
+    Join Us page.</p>
+    <a class="more" href="join_us.html">Join Us</a>
+  </div>
+</div></section>
+</main>
+
+<footer class="site-foot"><div class="wrap grid">
+  <div class="col-left">
+    <strong>Statistical Algorithms for Neural Dynamics Lab</strong>
+    Computational and Mathematical Neuroscience
+    <div class="houses">
+      <img src="logos/crm.png" alt="Centre de Recerca Matemàtica" width="104" height="34">
+      <img class="seal" src="logos/au-seal.svg" alt="Aarhus University" width="38" height="38">
+    </div>
+  </div>
+  <div class="col-mid">
+    Centre de Recerca Matemàtica<br>
+    Campus de Bellaterra, Edifici C<br>
+    08193 Bellaterra (Barcelona), Spain
+  </div>
+  <div class="col-mid2">
+    CFIN, Center of Functionally Integrative Neuroscience<br>
+    Aarhus University<br>
+    Universitetsbyen 3, Building 1710<br>
+    8000 Aarhus C, Denmark
+  </div>
+  <nav class="foot-links col-end" aria-label="Footer">
+    <a href="index.html">Home</a>
+    <a href="research.html">Research</a>
+    <a href="people.html">People</a>
+    <a href="publications.html">Publications</a>
+    <a href="software.html">Software</a>
+    <a href="join_us.html">Join Us</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</div></footer>
+
+<script src="script.js?v=5"></script>
+</body>
+</html>

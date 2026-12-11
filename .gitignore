@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Local tool state and backups
+.claude/
+.codex/
+.impeccable/
+.backup/
+
+# Maintainer notes and drafts, kept out of the public site and repo
+/README.md
+/PRODUCT.md
+/logo-ideas/
+__pycache__/
