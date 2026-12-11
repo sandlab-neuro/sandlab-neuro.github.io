@@ -26,6 +26,17 @@
     if (e.key === 'Escape') closeNav(true);
   });
 
+  // --- visitor counts (GoatCounter: no cookies, no personal data) -------
+  // Counts only on the live site, not when a page is opened from disk.
+  var GOATCOUNTER = 'sandlab';   // the site code registered at goatcounter.com
+  if (GOATCOUNTER && location.protocol === 'https:') {
+    var gc = document.createElement('script');
+    gc.async = true;
+    gc.src = 'https://gc.zgo.at/count.js';
+    gc.setAttribute('data-goatcounter', 'https://' + GOATCOUNTER + '.goatcounter.com/count');
+    document.head.appendChild(gc);
+  }
+
   // --- mark the current page in the nav -------------------------------
   var here = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
   if (here.indexOf('.') < 0) here += '.html';  // hosts that drop .html (/research)
